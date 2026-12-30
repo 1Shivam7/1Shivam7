@@ -14,7 +14,7 @@ I enjoy experimenting with new technologies, collaborating with developers, and 
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb&perline=7" alt="Frontend and Backend Technologies" />
 
-<img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode,postman,golang&perline=6" alt="Languages and Developer Tools" />
+<img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode,postman,golang&perline=7" alt="Languages and Developer Tools" />
 
 ### 🌐 Socials
 
