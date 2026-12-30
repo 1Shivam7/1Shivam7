@@ -30,6 +30,4 @@ I enjoy experimenting with new technologies, collaborating with developers, and 
   <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Email" />
 </a>
 
-<br><br>
-
 <img src="https://komarev.com/ghpvc/?username=Shivamtomar007&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
