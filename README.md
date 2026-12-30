@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Shivam
+# Hi, there 👋
 ### <em>Aspiring Full-Stack Developer · AI Enthusiast · Lifelong Learner</em>
 
 <p align="center">
