@@ -54,11 +54,11 @@
 
 ## 🌐 Connect With Me
 
-<a href="https://github.com/Shivamtomar007">
+<a href="https://github.com/1Shivam7/">
   <img src="https://skillicons.dev/icons?i=github&theme=dark" width="45" alt="GitHub" />
 </a>
 &nbsp;&nbsp;
-<a href="https://linkedin.com/in/yourlinkedin">
+<a href="https://www.linkedin.com/in/1shivam7/">
   <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="45" alt="LinkedIn" />
 </a>
 &nbsp;&nbsp;
