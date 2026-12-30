@@ -1,73 +1,35 @@
-<div align="center">
-
 # Hi there 👋
 
-### I'm Shivam Tomar
+I'm **Shivam Tomar**, an aspiring Full-Stack Developer and AI enthusiast.
 
-**Aspiring Full-Stack Developer | AI Enthusiast**
+I'm passionate about building clean, responsive, and user-friendly web applications. I enjoy turning ideas into practical solutions and exploring technologies that make software more efficient and accessible.
 
-</div>
+I'm currently strengthening my skills in **React, Node.js, Express, and MongoDB**, while actively practicing **Data Structures and Algorithms** to improve my problem-solving abilities.
 
-<br>
+I'm also interested in **Artificial Intelligence**, particularly integrating AI-powered features into real-world web applications. I value clean code, thoughtful design, and continuous learning.
 
-### 👨‍💻 About Me
+I enjoy experimenting with new technologies, collaborating with developers, and contributing to meaningful projects. My goal is to grow as a software engineer and build products that solve real-world problems.
 
-- 💻 I'm an aspiring **Full-Stack Developer** passionate about building modern web applications.
-- 🚀 I enjoy transforming creative ideas into functional and user-friendly digital experiences.
-- 🌱 Currently strengthening my skills in **React, Node.js, Express, and MongoDB**.
-- 🧠 Actively learning **Data Structures & Algorithms** to improve my problem-solving abilities.
-- 🤖 Exploring **Artificial Intelligence** and its integration into real-world applications.
-- 🎨 I believe great software combines **clean design, performance, and usability**.
-- 🛠️ I enjoy experimenting with new technologies and improving my development workflow.
-- 🤝 Open to **collaborations, open-source contributions, and knowledge sharing**.
-- 🎯 My goal is to become a skilled software engineer and build impactful digital products.
+### 💻 Tech Stack
 
-<br>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb&perline=7" alt="Frontend and Backend Technologies" />
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode,postman&perline=6" alt="Languages and Developer Tools" />
 
-## ⚡ Tech Stack
+### 🌐 Socials
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=js,python,cpp&theme=dark" alt="Languages" />
-
-<br>
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="Frontend" />
-
-<br>
-
-**Backend & Database**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" alt="Backend and Database" />
-
-<br>
-
-**Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Developer Tools" />
-
-<br><br>
-
-## 🌐 Connect With Me
-
-<a href="https://github.com/1Shivam7/">
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="45" alt="GitHub" />
+<a href="https://github.com/1Shivam7">
+  <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub" />
 </a>
-&nbsp;&nbsp;
+&nbsp;
 <a href="https://www.linkedin.com/in/1shivam7/">
-  <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="45" alt="LinkedIn" />
+  <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn" />
 </a>
-&nbsp;&nbsp;
+&nbsp;
 <a href="mailto:youremail@example.com">
-  <img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="45" alt="Email" />
+  <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Email" />
 </a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=Shivamtomar007&label=Profile%20Views&color=3B82F6&style=flat" alt="Profile Views" />
-
-</div>
+<img src="https://komarev.com/ghpvc/?username=Shivamtomar007&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
