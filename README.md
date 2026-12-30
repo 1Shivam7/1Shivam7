@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm **Shivam Tomar**, an aspiring Full-Stack Developer and AI enthusiast.
+I'm **Shivam**, an aspiring Full-Stack Developer and AI enthusiast.
 
 I'm passionate about building clean, responsive, and user-friendly web applications. I enjoy turning ideas into practical solutions and exploring technologies that make software more efficient and accessible.
 
@@ -14,7 +14,7 @@ I enjoy experimenting with new technologies, collaborating with developers, and 
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb&perline=7" alt="Frontend and Backend Technologies" />
 
-<img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode,postman&perline=6" alt="Languages and Developer Tools" />
+<img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode,postman,golang&perline=6" alt="Languages and Developer Tools" />
 
 ### 🌐 Socials
 
